@@ -289,3 +289,29 @@ Java/Spring Boot 백엔드 개발자가 되기 위한
 - for문과 size(), get()을 활용한 전체 종목 조회
 - clear()를 활용한 전체 보유 종목 삭제
 - isEmpty()를 활용한 리스트의 데이터 존재 여부 확인
+
+### Day 17 - 컬렉션 Framework (HashMap)
+
+- HashMap의 개념 및 Key-Value 구조
+- Key와 Value의 중복 허용 여부
+- put(), get(), remove()를 이용한 데이터 관리
+- containsKey()를 이용한 Key 존재 여부 확인
+- keySet(), values()를 이용한 데이터 조회
+- 향상된 for문(Enhanced for loop)의 구조 및 사용법
+
+**기본 실습 - 종목별 보유 수량 관리**
+
+- ArrayList를 이용한 Day 16 복습
+- HashMap을 이용한 종목명과 보유 수량 저장
+- 보유 종목 추가, 조회, 수정 및 삭제
+- 특정 종목의 보유 여부 확인
+- 존재하지 않는 Key 조회 시 null과 false 반환 확인
+- 전체 보유 종목 및 종목 개수 출력
+
+**추가 실습 - 종목별 보유 현황 및 전체 수량 계산**
+
+- keySet()을 이용한 종목명 순회
+- get()을 이용한 종목별 보유 수량 조회
+- values()를 이용한 보유 수량 순회
+- 향상된 for문을 활용한 종목별 보유 현황 출력
+- 누적 합계를 이용한 전체 보유 주식 수량 계산
