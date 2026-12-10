@@ -337,3 +337,27 @@ Java/Spring Boot 백엔드 개발자가 되기 위한
 - 지역변수의 유효 범위와 변수명 중복 오류 해결
 - clear()를 활용한 전체 종목 삭제
 - isEmpty()를 활용한 삭제 결과 검증
+
+## Day 19 - 제네릭(Generic)
+
+### 핵심 개념
+- 제네릭(Generic)
+- 타입 매개변수(Type Parameter)
+- 타입 안정성(Type Safety)
+- 제네릭 클래스(Generic Class)
+- 제네릭 메서드(Generic Method)
+- 래퍼 클래스(Wrapper Class)
+- 오토박싱(Autoboxing)과 언박싱(Unboxing)
+
+### 기본 실습
+- Day 18 HashSet 복습
+- StockBox 제네릭 클래스 구현
+- String, Integer, Double 타입의 객체 생성
+- 생성자를 활용한 데이터 초기화
+- Getter/Setter를 활용한 데이터 조회 및 수정
+
+### 추가 실습
+- 잘못된 타입 전달 시 컴파일 오류 확인
+- 제네릭 메서드 구현
+- 하나의 메서드로 다양한 타입의 데이터 출력
+- 코드 재사용성과 타입 안정성 이해
