@@ -361,3 +361,25 @@ Java/Spring Boot 백엔드 개발자가 되기 위한
 - 제네릭 메서드 구현
 - 하나의 메서드로 다양한 타입의 데이터 출력
 - 코드 재사용성과 타입 안정성 이해
+
+### Day 20 - 예외 처리 (Exception Handling)
+
+**핵심 개념**
+- try / catch / finally
+- throw / throws
+- 예외 객체와 getMessage()
+- 예외 전파 (Exception Propagation)
+- 검사 예외 (Checked Exception)
+- 비검사 예외 (Unchecked Exception)
+
+**기본 실습**
+- Day 19 제네릭 클래스 복습
+- ArithmeticException을 활용한 산술 연산 예외 처리
+- try-catch-finally 실행 흐름 확인
+- throw를 활용한 직접 예외 발생
+
+**추가 실습**
+- 주식 주문 수량 유효성 검증
+- 검증 메서드 분리 및 예외 전파
+- IllegalArgumentException의 throws 생략 가능 여부 확인
+- IOException의 예외 처리 및 선언 의무 확인
