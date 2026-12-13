@@ -383,3 +383,33 @@ Java/Spring Boot 백엔드 개발자가 되기 위한
 - 검증 메서드 분리 및 예외 전파
 - IllegalArgumentException의 throws 생략 가능 여부 확인
 - IOException의 예외 처리 및 선언 의무 확인
+
+## Day 21 - Java 종합 실습
+
+### 핵심 개념
+- 추상 클래스(Abstract Class)
+- 인터페이스(Interface)
+- 상속(Inheritance)
+- 캡슐화(Encapsulation)
+- 오버라이딩(Overriding)
+- 컬렉션(Collection)
+- 예외 처리(Exception Handling)
+
+### 기본 실습
+- Account 추상 클래스 구현
+- Transaction 인터페이스 정의
+- TradingAccount 클래스 구현
+- 입금, 출금 및 수수료 계산
+- HashMap을 활용한 보유 종목 관리
+- 주식 매수 및 매도
+- 전체 보유 종목 출력 및 수량 계산
+
+### 추가 실습
+- Checked Exception과 Unchecked Exception 복습
+- throw와 throws의 차이 확인
+- 음수 입출금 및 잔액 부족 예외 처리
+- 잘못된 거래금액 검증
+- 동일 종목 추가 매수 시 수량 합산
+- 전량 매도 시 보유 종목 삭제
+- 미보유 종목 및 보유 수량 초과 매도 검증
+- 예외 발생 이후 기존 데이터 유지 확인
